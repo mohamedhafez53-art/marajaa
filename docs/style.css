@@ -18,7 +18,7 @@ h4{margin:16px 0 4px;font-size:1rem;color:var(--navy2)}
 /* header */
 header{background:var(--navy);color:#fff;padding:14px 0}
 header .head{display:flex;align-items:center;gap:12px}
-header .logo{width:52px;height:52px;flex:0 0 52px;background:#fff;border-radius:14px;padding:3px;object-fit:contain}
+header .logo{width:52px;height:52px;flex:0 0 52px;object-fit:contain}
 header .brand{margin:0;font-weight:700;font-size:1.02rem;color:#fff;line-height:1.4}
 header .tag{margin:2px 0 0;color:#d9c07a;font-size:.82rem;line-height:1.4}
 header h1{margin:0;font-size:1.3rem;color:#fff}
